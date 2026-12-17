@@ -1,0 +1,18 @@
+[helpers]
+
+[default]
+depends = []
+
+[default.files]
+extensions = ""
+
+[default.variables]
+
+[settings]
+default_target_type = "automatic"
+
+[fastfetch.files]
+"configs/fastfetch" = "~/.config/fastfetch"
+
+[kitty.files]
+"configs/kitty" = { target = "~/.config/kitty", type = "symbolic" }
