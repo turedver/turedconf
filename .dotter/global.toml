@@ -17,5 +17,8 @@ default_target_type = "automatic"
 [fastfetch.files]
 "configs/fastfetch" = "~/.config/fastfetch"
 
+[fish.files]
+"configs/fish" = "~/.config/fish"
+
 [kitty.files]
 "configs/kitty" = { target = "~/.config/kitty", type = "symbolic" }
