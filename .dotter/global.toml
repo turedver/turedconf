@@ -22,3 +22,10 @@ default_target_type = "automatic"
 
 [kitty.files]
 "configs/kitty" = { target = "~/.config/kitty", type = "symbolic" }
+
+[qt5ct.files]
+"configs/qt5ct" = "~/.config/qt5ct"
+
+[qt6ct.files]
+"configs/qt6ct" = "~/.config/qt6ct"
+
