@@ -1,0 +1,24 @@
+[ExtractDialog]
+1366x768 screen: Window-Maximized=true
+
+[General]
+ConfirmClosingMultipleTabs=false
+LockPanels=false
+Version=202
+ViewPropsTimestamp=2026,9,23,12,55,31.618
+
+[IconsMode]
+PreviewSize=144
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled
+
+[PreviewSettings]
+Plugins=ffmpegthumbnailer,appimagethumbnail,audiothumbnail,glycin-heif,comicbookthumbnail,cursorthumbnail,djvuthumbnail,ebookthumbnail,exrthumbnail,directorythumbnail,imagethumbnail,glycin-image-rs,jpegthumbnail,glycin-jxl,kraorathumbnail,windowsexethumbnail,windowsimagethumbnail,opendocumentthumbnail,glycin-svg,svgthumbnail,textthumbnail
+
+[UiSettings]
+ColorScheme=BreezeDark

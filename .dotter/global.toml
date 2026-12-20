@@ -11,6 +11,9 @@ extensions = ""
 [settings]
 default_target_type = "automatic"
 
+[dolphin.files]
+"configs/dolphin/dolphinrc" = "~/.config/dolphinrc"
+
 [fastfetch.files]
 "configs/fastfetch" = "~/.config/fastfetch"
 
