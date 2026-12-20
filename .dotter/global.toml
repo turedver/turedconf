@@ -23,6 +23,9 @@ default_target_type = "automatic"
 [kitty.files]
 "configs/kitty" = { target = "~/.config/kitty", type = "symbolic" }
 
+[noctalia.files]
+"configs/noctalia" = "~/.local/state/noctalia"
+
 [qt5ct.files]
 "configs/qt5ct" = "~/.config/qt5ct"
 
