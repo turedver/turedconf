@@ -20,6 +20,9 @@ default_target_type = "automatic"
 [fish.files]
 "configs/fish" = "~/.config/fish"
 
+[hyprland.files]
+"configs/hyprland" = "~/.config/hypr/"
+
 [kitty.files]
 "configs/kitty" = { target = "~/.config/kitty", type = "symbolic" }
 
